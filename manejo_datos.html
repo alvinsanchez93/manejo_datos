@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página</title>
+</head>
+<body>
+    <h1>Manejo de Datos en JavaScript</h1>
+    
+    <form id="formulario">
+        <input type="text" id="textoEntrada" placeholder="Ingrese un elemento">
+        <button type="submit">Agregar</button>
+        <div id="mensajeError" style="color: red; margin-top: 5px;"></div>
+    </form>
+
+    <div class="controles" style="margin: 20px 0;">
+        <button id="btnEliminarPrimero">Eliminar Primer Elemento</button>
+        <button id="btnEliminarUltimo">Eliminar Último Elemento</button>
+        <button id="btnOrdenar">Ordenar Alfabéticamente</button>
+    </div>
+
+    <ul id="listaElementos">
+        <!-- Aquí se agregarán los elementos -->
+    </ul>
+
+    <div id="contenedorDinamico">
+        <h2>Contenido de la Lista</h2>
+        <p>Total de elementos: <span id="totalElementos">0</span></p>
+        <div id="elementosActuales">
+            <!-- Aquí se mostrará el contenido dinámico -->
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
